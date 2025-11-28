@@ -50,8 +50,7 @@ It utilizes \*\*MobileNetV2\*\* via Transfer Learning to ensure the model is lig
 
 &nbsp;   ```bash
 
-&nbsp;   git clone \[https://github.com/yourusername/crop-protection-edge-ai.git](https://github.com/yourusername/crop-protection-edge-ai.git)
-
+&nbsp;   git clone \[https://github.com/lelouch0018/smart-crop-safety-edgeai-prototype.git](https://github.com/lelouch0018/smart-crop-safety-edgeai-prototype.git)
 &nbsp;   cd crop-protection-edge-ai
 
 &nbsp;   ```
