@@ -98,6 +98,7 @@ This design choice makes the system deployable on solar-powered edge hardware in
 
 
 \## 📸 Demo
+<img width="1920" height="1200" alt="demo" src="https://github.com/user-attachments/assets/80021a4b-5bfc-463d-b473-49458d857b78" />
 
-!\[System Demo](demo.png)
+
 
